@@ -1,5 +1,5 @@
-github.com/Potterli20/golem v0.0.0-20261204200222-a6687297e300 h1:mZc35soYTK4xDkKVyozclF8feCeS4R67lobtHmM3eQw=
-github.com/Potterli20/golem v0.0.0-20261204200222-a6687297e300/go.mod h1:xRuEeSZ4iAGuLQJ0mfF7mw6Q+EIHupRmfqapw3FBNIg=
+github.com/Potterli20/golem v0.0.0-20261205050340-0e78c4b98f74 h1:GD323RyKH7X0VnoHl8sqIHtD/Hg8GKf89+1Ve5o+4a4=
+github.com/Potterli20/golem v0.0.0-20261205050340-0e78c4b98f74/go.mod h1:tpVfTkcXoLTLchGM8GRyCfipz/2OXaVBWeMT8EAC4FM=
 github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=
 github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
 github.com/miekg/dns v1.1.74 h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
