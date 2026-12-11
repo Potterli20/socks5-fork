@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	github.com/Potterli20/golem v0.0.0-20261209193639-29a68e5dda53 // indirect
+	github.com/Potterli20/golem v0.0.0-20261211050335-efc53a69fe3d // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
