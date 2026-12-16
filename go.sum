@@ -1,13 +1,11 @@
-github.com/Potterli20/golem v0.0.0-20261214234903-8616b334a90e h1:DHF3ro6FPNCeXnZIjZI/MssCNVTU4T86DU9uNA/U1xM=
-github.com/Potterli20/golem v0.0.0-20261214234903-8616b334a90e/go.mod h1:qcRC1mFJwzRn82ulrd9NrN/eu+cSGypT8CYCKizXJ48=
+github.com/Potterli20/golem v0.0.0-20261215172954-9a245af47130 h1:DEhphrLnvI5W1BnS4KZ5dhOEqDfGFLF8w9BGS9yroqE=
+github.com/Potterli20/golem v0.0.0-20261215172954-9a245af47130/go.mod h1:5IQfPnFxpSuXD4BMz7epT+64B4BKH7FBc62axJvYOUc=
 github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=
 github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
 github.com/miekg/dns v1.1.74 h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
 github.com/miekg/dns v1.1.74/go.mod h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
 github.com/txthinking/runnergroup v0.0.0-20250224021307-5864ffeb65ae h1:ArVM1jICfm7g4E4dBet+KHUFMLuxmj1Nxdp/tr3ByCU=
 github.com/txthinking/runnergroup v0.0.0-20250224021307-5864ffeb65ae/go.mod h1:cldYm15/XHcGt7ndItnEWHwFZo7dinU+2QoyjfErhsI=
-golang.org/x/mod v0.43.0 h1:MFuq5J6s35W9D3IjkwyWc9vHh0nENOrt5K8Iof4ofmg=
-golang.org/x/mod v0.43.0/go.mod h1:4ec1JnuyBz5+FIVhg86UsA39YG8BpnrZdJYSNHmGzHY=
 golang.org/x/mod v0.44.0 h1:hg0fDBZ88WVX4qybWUskhnZCKlW/QT+FsC6RL0a8DhQ=
 golang.org/x/mod v0.44.0/go.mod h1:xvLutBHi5/CniiRvjdOQFmiqkA+6W75eqB/YrRpUnVo=
 golang.org/x/net v0.65.0 h1:NiZK95UyWpPSIeZVsl5H2z+a8qIkbdgqW0FklA2Bpmw=
