@@ -5,7 +5,7 @@ go 1.26.0
 tool golang.org/x/tools/cmd/stringer
 
 require (
-	github.com/miekg/dns v1.1.74
+	github.com/miekg/dns v1.1.75
 	github.com/txthinking/runnergroup v0.0.0-20250224021307-5864ffeb65ae
 )
 
